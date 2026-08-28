@@ -1,0 +1,71 @@
+/***** RESET *****/
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code,del, dfn, em, font, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var, b, u, i, center,dl, dt, dd, ol, ul, li,fieldset, form, label, legend,table, caption, tbody, tfoot, thead, tr {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	outline: 0;
+	/*font-size: 100%;
+	vertical-align: baseline;*/
+	
+}
+html, body {height:100%;}
+body {line-height: 1;}
+ol, ul {list-style: none;}
+blockquote, q {quotes: none;}
+blockquote:before, blockquote:after, q:before, q:after {content: '';content: none;}
+table {border-collapse: collapse;border-spacing: 0;} /* tables still need 'cellspacing="0"' in the markup */
+textarea {overflow:auto;}
+/***** RESET *****/
+
+body {background-color:#000;}
+
+.nasaall {width: 81.25rem; height: 102.5rem; border: 1px solid #000; margin: 0px auto; padding: 0px}
+
+header#headernasa {width: 81.25rem; height: 8.05rem; background: url(Resimler/NR/backgroundmaboy.jpg); background-size: 31rem auto; position:fixed;}
+
+#nasalogo {width: 125px; height:125px; background-image: url(Resimler/NR/Animate.gif); background-size: 125px 125px; float: left; display: block;}
+#nasamain1 {width: 81.25rem; height: 64rem; background: #000 ; margin: 8.7rem 0 1.5rem 0;}
+#nasafooter {width: 81.25rem; height: 5.5rem; background: rgb(0, 0, 0); margin: 2rem 0 0rem 0; float: left;}
+
+
+#nasanav1 {width: 49rem; height: 3.125rem; float: left; margin: 1.2rem 0 0 9.5rem;}
+#nasasearchshare {width: 11.5rem; height: 3.125rem; float: left; margin: 1.25rem 0 0 2rem;}
+#nasasearchshare input {background: #333333; width: 132px; height: 2.3rem; margin: 3px 0 0 0; font: normal 13px tahoma; color: #fff; border: none; float: left; padding: 0 0 0 7px;}
+#nasasearchshare a {background: url(Resimler/NR/585e4ad1cb11b227491c3391.png) center; background-size: 1.75rem 1.75rem; width: 1.75rem; height: 1.75rem; margin: 8px 0 0 -2rem; float: left;}
+#nasasearchshare a#nasasearchsharea2 {background: url(Resimler/NR/share.png) center; background-size: 1.1rem 1.1rem; width: 1.1rem; height: 1.1rem; margin: 0.808rem 0 0 6px; float: left;}
+
+#nasanav1 li a{padding: 0 0.813rem 0 0.813rem; height: 3.125rem; border-right: 2px solid #666; float: left; font: normal 19px tahoma; color: #fff; line-height: 3.125rem; text-decoration: none}
+#nasanav1 li a#nasali7 {border:0px; padding: 0 0 0 0.813rem}
+
+
+#nasanav2 {width: 60.5rem; height: 2.5rem; float: left; margin: 1.2rem 0 0 2.4rem;}
+#nasanav2 ul {width: 100%; height: 100%; background: #555; padding: 0;}
+#nasanav2 li a{padding: 0 15px 0 15px; height: 1.5rem; margin: 8px 0 0 0; float: left; text-decoration: none; font: normal 13px tahoma; color: #fff; line-height: 1.5rem; border-right: 1px solid #999; }
+#nasanav2 li a#benefitsnasanav {border: none;}
+#nasanav2 li a:hover {background: #888;}
+
+#nasar1 {display: block; width: 42rem; height: 39rem; background: url(Resimler/NR/nasarocket.jpg); background-size: 42rem auto; margin: 0 10px 0px 0; float: left;}
+#nasar2 {display: block; width: 38.62rem; height: 19.07rem; background: url(Resimler/NR/nasaplane2.jpg); background-size: 38.62rem auto; float: left;}
+#nasar3 {display: block; width: 18.75rem; height: 19.31rem; background: url(Resimler/NR/nasarobot.jpg)center; background-size: 19.31rem 19.31rem; float: left;}
+#nasar4 {display: block; width: 21rem; height: 21rem; background: url(Resimler/NR/place.jpg) center; background-size: 37rem auto ;float: left; margin: 10px 10px 0 0;}
+#nasar5 {display: block; width: 38rem; height: 21rem; background: url(Resimler/NR/nasaskyimage.jpg)center; background-size: 46rem auto; float: left; margin: 10px 10px 0 0}
+#nasar6 {display: block; width: 21rem; height: 21rem; background: url(Resimler/NR/nasaplane.jpg)center; background-size: 35rem auto ;float: left; margin: 10px 0px 2rem 0}
+
+#nasat1 {width: 18.675rem; height: 19.31rem; background: #39719E; float: right; font: normal 13px helvetica; color: #fff; text-decoration: none; padding: 0 5px 0 5px; margin: 0 0 10px 0px;}
+#nasat1 a {display: block; padding: 7px 0 0 0; font: normal 13px helvetica; color: #fff; text-decoration: none;}
+#nasat1 a:hover {text-decoration: underline;}
+#nasat1span2 a { text-indent: 10px; padding: 1px 11px 0 0; float:left; display: block;}
+#nasat1span1 {width: 17.75rem; height: 1.3rem; border-bottom: 1px solid #fff; margin: 20px auto 3px auto; }
+#nasat1span2 {width: 18.35rem; height: 1.1rem; border-top: 1px solid #fff; margin: 10px auto 0px auto;}
+
+#nmore {width: 100%; height:2.7rem; float:left; display: block; background-color: #0B3D91; text-align: center;  text-decoration: none; font: bold 16px sans-serif; color: #fff; line-height: 2.7rem;}
+#nmore:hover {background-color: #5D7FB9}
+
+#nflogo {width: 80px; height: 66px; background: url(Resimler/NR/NASA_logo.png) center; background-size: 80px auto; float: left;}
+#nftext {width: 395px; height: 35px; font: bold 13px tahoma; color: #fff;}
+#nflinks {width: 905px; height: 40px; margin: 30px 0 0 0; float: right;}
+#nflinks li{float: left;}
+#nflinks a {font: bold 13px tahoma; color: #5D7FB9; text-decoration: none; display: block; padding: 0px 25px 0 0}
+#nflinks a#nflend {padding: 0px}
+#nflinks a:hover {text-decoration: line-through;}
